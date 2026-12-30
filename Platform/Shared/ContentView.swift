@@ -13,6 +13,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
+// QTP modification: .qtp open-in routing in this fork.
+//
 
 import SwiftUI
 import UniformTypeIdentifiers
@@ -152,6 +154,20 @@ struct ContentView: View {
             if data.alertItem == nil {
                 data.showNewVMSheet = false
                 data.alertItem = .downloadUrl(url)
+            }
+        } else if url.isFileURL && url.pathExtension.lowercased() == "qtp" {
+            // QTP: copy pack into Documents; apply from the QTP sheet.
+            // No file picker is involved in this path.
+            data.busyWorkAsync {
+                let dest = QTPDocuments.documentsURL.appendingPathComponent(url.lastPathComponent)
+                if dest.standardizedFileURL != url.standardizedFileURL {
+                    if FileManager.default.fileExists(atPath: dest.path) {
+                        try FileManager.default.removeItem(at: dest)
+                    }
+                    let scoped = url.startAccessingSecurityScopedResource()
+                    defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+                    try FileManager.default.copyItem(at: url, to: dest)
+                }
             }
         } else if url.isFileURL {
             data.busyWorkAsync {

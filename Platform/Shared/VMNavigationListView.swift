@@ -13,6 +13,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
+// QTP modification: QTP Documents sheet toolbar entry in this fork.
+//
 
 import SwiftUI
 import TipKit
@@ -129,6 +131,7 @@ private struct VMListModifier: ViewModifier {
     @State private var settingsPresented = false
     @State private var sheetPresented = false
     @State private var donatePresented = false
+    @State private var qtpPresented = false
 
     private let _donateTip: Any?
     private let _createTip: Any?
@@ -177,10 +180,21 @@ private struct VMListModifier: ViewModifier {
                 #if !os(macOS) && !WITH_REMOTE
                 UTMDonateView()
                 #endif
+            } else if qtpPresented {
+                QTPDocumentsView()
             }
         }
         .onChange(of: data.showNewVMSheet) { newValue in
             if newValue {
+                settingsPresented = false
+                donatePresented = false
+                qtpPresented = false
+                sheetPresented = true
+            }
+        }
+        .onChange(of: qtpPresented) { newValue in
+            if newValue {
+                data.showNewVMSheet = false
                 settingsPresented = false
                 donatePresented = false
                 sheetPresented = true
@@ -204,6 +218,7 @@ private struct VMListModifier: ViewModifier {
             if !newValue {
                 settingsPresented = false
                 donatePresented = false
+                qtpPresented = false
                 data.showNewVMSheet = false
             }
         }
@@ -213,6 +228,9 @@ private struct VMListModifier: ViewModifier {
         #else
         .sheet(isPresented: $data.showNewVMSheet) {
             VMWizardView()
+        }
+        .sheet(isPresented: $qtpPresented) {
+            QTPDocumentsView()
         }
         #if !os(macOS) && !WITH_REMOTE
         .sheet(isPresented: $donatePresented) {
@@ -236,6 +254,13 @@ private struct VMListModifier: ViewModifier {
             ToolbarItem(placement: .navigation) {
                 newButton
             }
+            ToolbarItem(placement: .navigation) {
+                Button {
+                    qtpPresented.toggle()
+                } label: {
+                    Label("QTP", systemImage: "doc.badge.gearshape")
+                }
+            }
         }
         #elseif WITH_REMOTE // FIXME: implement remote feature
         view.toolbar {
@@ -247,6 +272,7 @@ private struct VMListModifier: ViewModifier {
                 createItem
                 ToolbarSpacer(.fixed, placement: .navigationBarLeading)
                 donateItem
+                qtpItem
                 settingsItem
                 editItem
             }
@@ -254,6 +280,7 @@ private struct VMListModifier: ViewModifier {
             view.toolbar {
                 createItem
                 donateItem
+                qtpItem
                 settingsItem
                 editItem
             }
@@ -262,6 +289,7 @@ private struct VMListModifier: ViewModifier {
         view.toolbar {
             createItem
             donateItem
+            qtpItem
             editItem
         }
         #endif
@@ -310,6 +338,16 @@ private struct VMListModifier: ViewModifier {
         }
     }
     #endif
+
+    private var qtpItem: some ToolbarContent {
+        ToolbarItem(placement: .navigationBarTrailing) {
+            Button {
+                qtpPresented.toggle()
+            } label: {
+                Label("QTP", systemImage: "doc.badge.gearshape")
+            }
+        }
+    }
 
     #if !os(visionOS) && !WITH_REMOTE
     private var settingsItem: some ToolbarContent {

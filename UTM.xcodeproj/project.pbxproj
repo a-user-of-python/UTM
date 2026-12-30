@@ -85,8 +85,17 @@
 		841619AB284315F9000034B2 /* UTMConfigurationInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619A9284315F9000034B2 /* UTMConfigurationInfo.swift */; };
 		841619AC284315F9000034B2 /* UTMConfigurationInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619A9284315F9000034B2 /* UTMConfigurationInfo.swift */; };
 		841619AE28431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */; };
+		97846B1DF44F17BDB74DD02E /* QTPUTMImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */; };
+		5105B30FEFA62BD245596F09 /* QTPPackParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */; };
+		1D6B7D8D369AC9343046BF12 /* QTPPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE67D880089EDA8AB8496A14 /* QTPPack.swift */; };
 		841619AF28431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */; };
+		F1C1D87F6D092BA4692FC1A3 /* QTPUTMImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */; };
+		5169D3B04E25FE4A438641EE /* QTPPackParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */; };
+		2B8A9544D57E779291F5D0D6 /* QTPPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE67D880089EDA8AB8496A14 /* QTPPack.swift */; };
 		841619B028431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */; };
+		B7B651EEC30D0E768EA1EB91 /* QTPUTMImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */; };
+		B101F9250901199BE44729FD /* QTPPackParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */; };
+		B912B6B7797DA13F9FA4996E /* QTPPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE67D880089EDA8AB8496A14 /* QTPPack.swift */; };
 		841619B228431DA5000034B2 /* UTMQemuConfigurationQEMU.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619B128431DA5000034B2 /* UTMQemuConfigurationQEMU.swift */; };
 		841619B328431DA5000034B2 /* UTMQemuConfigurationQEMU.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619B128431DA5000034B2 /* UTMQemuConfigurationQEMU.swift */; };
 		841619B428431DA5000034B2 /* UTMQemuConfigurationQEMU.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619B128431DA5000034B2 /* UTMQemuConfigurationQEMU.swift */; };
@@ -112,8 +121,14 @@
 		842B9F8D28CC58B700031EE7 /* UTMPatches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842B9F8C28CC58B700031EE7 /* UTMPatches.swift */; };
 		842B9F8E28CC58B700031EE7 /* UTMPatches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842B9F8C28CC58B700031EE7 /* UTMPatches.swift */; };
 		8432329028C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */; };
+		9641A1879DE71362EF3214E6 /* QTPDocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF051D474E545789997CDE2F /* QTPDocumentsView.swift */; };
+		4C50F56A26BAE5FBFF63391E /* QTPDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */; };
 		8432329128C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */; };
+		ADB172E6B12F160B5CEAA07E /* QTPDocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF051D474E545789997CDE2F /* QTPDocumentsView.swift */; };
+		BD7A07FE9E80C05F36B1B7A4 /* QTPDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */; };
 		8432329228C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */; };
+		2FC6D366C5CA5992782666DD /* QTPDocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF051D474E545789997CDE2F /* QTPDocumentsView.swift */; };
+		F8403EDFD33249C7571E9F97 /* QTPDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */; };
 		8432329428C2ED9000CFBC97 /* FileBrowseField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432329328C2ED9000CFBC97 /* FileBrowseField.swift */; };
 		8432329528C2ED9000CFBC97 /* FileBrowseField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432329328C2ED9000CFBC97 /* FileBrowseField.swift */; };
 		8432329628C2ED9000CFBC97 /* FileBrowseField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432329328C2ED9000CFBC97 /* FileBrowseField.swift */; };
@@ -1120,6 +1135,9 @@
 		CEF7F5C42AEEDCC400E34952 /* BigButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF0304C26A2AFBE00667B63 /* BigButtonStyle.swift */; };
 		CEF7F5C52AEEDCC400E34952 /* UTMVirtualMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE020BB524B14F8400B44AB6 /* UTMVirtualMachine.swift */; };
 		CEF7F5C62AEEDCC400E34952 /* UTMQemuConfigurationSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */; };
+		F1FC89F8DC790DAB656C8C37 /* QTPUTMImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */; };
+		71411E0ADEFD755DA02540FA /* QTPPackParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */; };
+		13FC7D65E00E8618D2CB0DCA /* QTPPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE67D880089EDA8AB8496A14 /* QTPPack.swift */; };
 		CEF7F5C72AEEDCC400E34952 /* VMWizardSharingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEBE820626A4C74E007AAB12 /* VMWizardSharingView.swift */; };
 		CEF7F5C82AEEDCC400E34952 /* VMConfigInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CED814EB24C7C2850042F0F1 /* VMConfigInfoView.swift */; };
 		CEF7F5C92AEEDCC400E34952 /* MenuLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F909FE289488F90008DBE2 /* MenuLabel.swift */; };
@@ -1195,6 +1213,8 @@
 		CEF7F6172AEEDCC400E34952 /* Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB63A7524F4654400CAF323 /* Main.swift */; };
 		CEF7F6192AEEDCC400E34952 /* VMCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2D954324AD4F980059923A /* VMCardView.swift */; };
 		CEF7F61A2AEEDCC400E34952 /* VMNavigationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */; };
+		9CFC0EA98C47547781CC642A /* QTPDocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF051D474E545789997CDE2F /* QTPDocumentsView.swift */; };
+		7B41B05E34336D07C665D6E6 /* QTPDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */; };
 		CEF7F61B2AEEDCC400E34952 /* UTMSingleWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841E58CD28937FED00137A20 /* UTMSingleWindowView.swift */; };
 		CEF7F61C2AEEDCC400E34952 /* UTMLegacyQemuConfiguration+Sharing.m in Sources */ = {isa = PBXBuildFile; fileRef = CE059DC4243BFA3200338317 /* UTMLegacyQemuConfiguration+Sharing.m */; };
 		CEF7F61D2AEEDCC400E34952 /* SizeTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C505AB28C588EC007CE8FF /* SizeTextField.swift */; };
@@ -1976,6 +1996,9 @@
 		841619A5284315C1000034B2 /* UTMQemuConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMQemuConfiguration.swift; sourceTree = "<group>"; };
 		841619A9284315F9000034B2 /* UTMConfigurationInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMConfigurationInfo.swift; sourceTree = "<group>"; };
 		841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMQemuConfigurationSystem.swift; sourceTree = "<group>"; };
+		42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QTP/QTPUTMImporter.swift; sourceTree = "<group>"; };
+		6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QTP/QTPPackParser.swift; sourceTree = "<group>"; };
+		BE67D880089EDA8AB8496A14 /* QTPPack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QTP/QTPPack.swift; sourceTree = "<group>"; };
 		841619B128431DA5000034B2 /* UTMQemuConfigurationQEMU.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMQemuConfigurationQEMU.swift; sourceTree = "<group>"; };
 		841619B52843226B000034B2 /* QEMUConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QEMUConstant.swift; sourceTree = "<group>"; };
 		841E58CA28937EE200137A20 /* UTMExternalSceneDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UTMExternalSceneDelegate.swift; sourceTree = "<group>"; };
@@ -1987,6 +2010,8 @@
 		84258C41288F806400C66366 /* VMToolbarUSBMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMToolbarUSBMenuView.swift; sourceTree = "<group>"; };
 		842B9F8C28CC58B700031EE7 /* UTMPatches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMPatches.swift; sourceTree = "<group>"; };
 		8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMNavigationListView.swift; sourceTree = "<group>"; };
+		DF051D474E545789997CDE2F /* QTPDocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QTP/QTPDocumentsView.swift; sourceTree = "<group>"; };
+		B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QTP/QTPDocuments.swift; sourceTree = "<group>"; };
 		8432329328C2ED9000CFBC97 /* FileBrowseField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileBrowseField.swift; sourceTree = "<group>"; };
 		8432329728C3017F00CFBC97 /* GlobalFileImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalFileImporter.swift; sourceTree = "<group>"; };
 		843232B628C4816100CFBC97 /* UTMDownloadSupportToolsTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UTMDownloadSupportToolsTask.swift; sourceTree = "<group>"; };
@@ -3320,6 +3345,9 @@
 				8443EFF928456F3B00B2E6E2 /* UTMQemuConfigurationSharing.swift */,
 				843BF83328450C0B0029D60D /* UTMQemuConfigurationSound.swift */,
 				841619AD28431952000034B2 /* UTMQemuConfigurationSystem.swift */,
+				42C0DE09C0CB26F1E263447D /* QTPUTMImporter.swift */,
+				6F8E0902B6914F13A2D2A931 /* QTPPackParser.swift */,
+				BE67D880089EDA8AB8496A14 /* QTPPack.swift */,
 				848D99B3286300160055C215 /* QEMUArgument.swift */,
 				848D99BF2866D9CE0055C215 /* QEMUArgumentBuilder.swift */,
 				841619B52843226B000034B2 /* QEMUConstant.swift */,
@@ -3565,6 +3593,8 @@
 				2C33B3A82566C9B100A954A6 /* VMContextMenuModifier.swift */,
 				CE2D954B24AD4F980059923A /* VMDetailsView.swift */,
 				8432328F28C2CDAD00CFBC97 /* VMNavigationListView.swift */,
+				DF051D474E545789997CDE2F /* QTPDocumentsView.swift */,
+				B3A948CAFBFF1D54202F130F /* QTPDocuments.swift */,
 				CE2D954224AD4F980059923A /* VMPlaceholderView.swift */,
 				CE2D954524AD4F980059923A /* VMRemovableDrivesView.swift */,
 				B5BB911D9C7D6564198DAC87 /* VMSnapshotsView.swift */,
@@ -4698,6 +4728,9 @@
 				CEF0304E26A2AFBE00667B63 /* BigButtonStyle.swift in Sources */,
 				CE020BB624B14F8400B44AB6 /* UTMVirtualMachine.swift in Sources */,
 				841619AE28431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */,
+				97846B1DF44F17BDB74DD02E /* QTPUTMImporter.swift in Sources */,
+				5105B30FEFA62BD245596F09 /* QTPPackParser.swift in Sources */,
+				1D6B7D8D369AC9343046BF12 /* QTPPack.swift in Sources */,
 				CEBE820726A4C74E007AAB12 /* VMWizardSharingView.swift in Sources */,
 				CED814EC24C7C2850042F0F1 /* VMConfigInfoView.swift in Sources */,
 				84F909FF289488F90008DBE2 /* MenuLabel.swift in Sources */,
@@ -4797,6 +4830,8 @@
 				848F71E8277A2A4E006A0240 /* UTMSerialPort.swift in Sources */,
 				CE2D958F24AD4FF00059923A /* VMCardView.swift in Sources */,
 				8432329028C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */,
+				9641A1879DE71362EF3214E6 /* QTPDocumentsView.swift in Sources */,
+				4C50F56A26BAE5FBFF63391E /* QTPDocuments.swift in Sources */,
 				841E58CE28937FED00137A20 /* UTMSingleWindowView.swift in Sources */,
 				CED779E52C78C82A00EB82AE /* UTMTips.swift in Sources */,
 				CE2D930B24AD46670059923A /* UTMLegacyQemuConfiguration+Sharing.m in Sources */,
@@ -4851,6 +4886,9 @@
 				CEF0307626A2B40B00667B63 /* VMWizardHardwareView.swift in Sources */,
 				CED234EE254796E500ED0A57 /* NumberTextField.swift in Sources */,
 				841619B028431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */,
+				B7B651EEC30D0E768EA1EB91 /* QTPUTMImporter.swift in Sources */,
+				B101F9250901199BE44729FD /* QTPPackParser.swift in Sources */,
+				B912B6B7797DA13F9FA4996E /* QTPPack.swift in Sources */,
 				CE2D957224AD4F990059923A /* UTMExtensions.swift in Sources */,
 				843BF8322844853E0029D60D /* UTMQemuConfigurationNetwork.swift in Sources */,
 				CE88A1522E2344A900EAA28E /* UTMVirtualMachineEntityQuery.swift in Sources */,
@@ -4916,6 +4954,8 @@
 				845F95E52A57628400A016D7 /* UTMSWTPM.swift in Sources */,
 				844EC0FB2773EE49003C104A /* UTMDownloadIPSWTask.swift in Sources */,
 				8432329228C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */,
+				2FC6D366C5CA5992782666DD /* QTPDocumentsView.swift in Sources */,
+				F8403EDFD33249C7571E9F97 /* QTPDocuments.swift in Sources */,
 				CE0B6CF324AD568400FE012D /* UTMLegacyQemuConfiguration.m in Sources */,
 				8401FDA8269D4A4100265F0D /* VMConfigAppleSharingView.swift in Sources */,
 				CE0B6CFC24AD568400FE012D /* UTMLegacyQemuConfigurationPortForward.m in Sources */,
@@ -5085,6 +5125,9 @@
 				CEA45E3A263519B5002FA97D /* UTMLegacyQemuConfiguration+System.m in Sources */,
 				848D99A9285DB5550055C215 /* VMConfigConstantPicker.swift in Sources */,
 				841619AF28431952000034B2 /* UTMQemuConfigurationSystem.swift in Sources */,
+				F1C1D87F6D092BA4692FC1A3 /* QTPUTMImporter.swift in Sources */,
+				5169D3B04E25FE4A438641EE /* QTPPackParser.swift in Sources */,
+				2B8A9544D57E779291F5D0D6 /* QTPPack.swift in Sources */,
 				8432329528C2ED9000CFBC97 /* FileBrowseField.swift in Sources */,
 				843BF82528441EAD0029D60D /* UTMQemuConfigurationDisplay.swift in Sources */,
 				CE9B15422B11A74E003A32DD /* UTMRemoteKeyManager.swift in Sources */,
@@ -5111,6 +5154,8 @@
 				8471770727CC974F00D3A50B /* DefaultTextField.swift in Sources */,
 				CE9B15482B12A87E003A32DD /* GenerateKey.c in Sources */,
 				8432329128C2CDAD00CFBC97 /* VMNavigationListView.swift in Sources */,
+				ADB172E6B12F160B5CEAA07E /* QTPDocumentsView.swift in Sources */,
+				BD7A07FE9E80C05F36B1B7A4 /* QTPDocuments.swift in Sources */,
 				CEA45E61263519B5002FA97D /* VMConfigNetworkView.swift in Sources */,
 				84018698288B71BF0050AC51 /* BusyIndicator.swift in Sources */,
 				CEA45E63263519B5002FA97D /* UTMLegacyViewState.m in Sources */,
@@ -5314,6 +5359,9 @@
 				CEF7F5C42AEEDCC400E34952 /* BigButtonStyle.swift in Sources */,
 				CEF7F5C52AEEDCC400E34952 /* UTMVirtualMachine.swift in Sources */,
 				CEF7F5C62AEEDCC400E34952 /* UTMQemuConfigurationSystem.swift in Sources */,
+				F1FC89F8DC790DAB656C8C37 /* QTPUTMImporter.swift in Sources */,
+				71411E0ADEFD755DA02540FA /* QTPPackParser.swift in Sources */,
+				13FC7D65E00E8618D2CB0DCA /* QTPPack.swift in Sources */,
 				CEF7F5C72AEEDCC400E34952 /* VMWizardSharingView.swift in Sources */,
 				CEF7F5C82AEEDCC400E34952 /* VMConfigInfoView.swift in Sources */,
 				CEF7F5C92AEEDCC400E34952 /* MenuLabel.swift in Sources */,
@@ -5400,6 +5448,8 @@
 				CEF7F6172AEEDCC400E34952 /* Main.swift in Sources */,
 				CEF7F6192AEEDCC400E34952 /* VMCardView.swift in Sources */,
 				CEF7F61A2AEEDCC400E34952 /* VMNavigationListView.swift in Sources */,
+				9CFC0EA98C47547781CC642A /* QTPDocumentsView.swift in Sources */,
+				7B41B05E34336D07C665D6E6 /* QTPDocuments.swift in Sources */,
 				CEF7F61B2AEEDCC400E34952 /* UTMSingleWindowView.swift in Sources */,
 				CEF7F61C2AEEDCC400E34952 /* UTMLegacyQemuConfiguration+Sharing.m in Sources */,
 				CEF7F61D2AEEDCC400E34952 /* SizeTextField.swift in Sources */,
