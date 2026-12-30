@@ -90,7 +90,7 @@ struct QTPDocumentsView: View {
                         }
                         Picker("Apply to VM", selection: $targetVM) {
                             Text("Choose a stopped VM").tag(VMData?.none)
-                            ForEach(data.virtualMachines.filter { $0.isLoaded && $0.state == .stopped }) { vm in
+                            ForEach(data.virtualMachines.filter { $0.isLoaded && $0.isModifyAllowed && !$0.hasSuspendState }) { vm in
                                 Text(vm.detailsTitleLabel).tag(VMData?.some(vm))
                             }
                         }

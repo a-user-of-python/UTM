@@ -116,7 +116,7 @@ enum QTPDocuments {
     /// AdditionalArguments is never written from pack data.
     @MainActor
     static func apply(_ result: QTPImportResult, to vm: VMData, data: UTMData) async throws -> [String] {
-        guard vm.state == .stopped else {
+        guard vm.isModifyAllowed && !vm.hasSuspendState else {
             throw QTPDocumentsError.vmRunning
         }
         guard let config = vm.config as? UTMQemuConfiguration else {
